@@ -1,3 +1,8 @@
+### Run with Angular
+```
+$ng test --code-coverage=true --watch=false --browsers=ChromeHeadless
+$ng build
+```
 ### Fake API Server
 ```
 $npm install -g json-server
